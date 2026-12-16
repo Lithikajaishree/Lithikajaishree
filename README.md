@@ -31,6 +31,8 @@ Description: A secure, responsive web application developed to help users track 
 Key Features: Secure JWT & bcrypt user authentication, dynamic spending dashboards with data visualization charts, custom date/category filters, and a responsive frontend UI.
 Tech Stack: Node.js, Express.js, SQLite, JavaScript, Bootstrap, HTML/CSS.
 🔗 Live Demo: spendwise.gutknecht.pl
+
+
 🔹 **Kraków Air Quality Tracker — Automated Data Pipeline**
 
 **Description:** A Python data pipeline that fetches hourly air quality data (PM10, PM2.5, NO₂) for Kraków from a public REST API, cleans it and stores it in SQLite without duplicates. It runs automatically every hour and draws charts of daily and hourly trends compared with the WHO guideline.
